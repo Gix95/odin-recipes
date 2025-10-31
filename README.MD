@@ -1,0 +1,1 @@
+This is my first project  of the odin project course. It willl  help me learn the basics of development
